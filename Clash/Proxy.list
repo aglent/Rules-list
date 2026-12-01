@@ -3,13 +3,13 @@
 # NAME: ProxyLite
 # AUTHOR: blackmatrix7
 # REPO: https://gitlab.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:51
-# DOMAIN: 23
+# UPDATED: 2026-10-26 04:17:17
+# DOMAIN: 24
 # DOMAIN-KEYWORD: 20
-# DOMAIN-SUFFIX: 842
-# IP-CIDR: 86
+# DOMAIN-SUFFIX: 861
+# IP-CIDR: 89
 # IP-CIDR6: 4
-# TOTAL: 975
+# TOTAL: 998
 payload:
   - DOMAIN,addons.mozilla.org
   - DOMAIN,amp-api.podcasts.apple.com
@@ -26,6 +26,7 @@ payload:
   - DOMAIN,cdp.cloud.unity3d.com
   - DOMAIN,clubhouse.pubnubapi.com
   - DOMAIN,copilot.microsoft.com
+  - DOMAIN,github-api.arkoselabs.com
   - DOMAIN,lab.skk.moe
   - DOMAIN,location.microsoft.com
   - DOMAIN,login.microsoftonline.com
@@ -112,7 +113,10 @@ payload:
   - DOMAIN-SUFFIX,bet365.com
   - DOMAIN-SUFFIX,betvictor.com
   - DOMAIN-SUFFIX,bibox.com
+  - DOMAIN-SUFFIX,bidobido.xyz
   - DOMAIN-SUFFIX,bigsound.org
+  - DOMAIN-SUFFIX,bikaios.xyz
+  - DOMAIN-SUFFIX,bikawebapp.com
   - DOMAIN-SUFFIX,binance.cc
   - DOMAIN-SUFFIX,binance.com
   - DOMAIN-SUFFIX,binance.me
@@ -218,6 +222,7 @@ payload:
   - DOMAIN-SUFFIX,disq.us
   - DOMAIN-SUFFIX,disqus.com
   - DOMAIN-SUFFIX,disquscdn.com
+  - DOMAIN-SUFFIX,diwodiwo.xyz
   - DOMAIN-SUFFIX,dler.io
   - DOMAIN-SUFFIX,dlive.tv
   - DOMAIN-SUFFIX,dmm.co.jp
@@ -233,6 +238,7 @@ payload:
   - DOMAIN-SUFFIX,duckduckgo.com
   - DOMAIN-SUFFIX,dueapp.com
   - DOMAIN-SUFFIX,dw.com
+  - DOMAIN-SUFFIX,e-hentai.org
   - DOMAIN-SUFFIX,earthcam.com
   - DOMAIN-SUFFIX,easybib.com
   - DOMAIN-SUFFIX,economist.com
@@ -247,6 +253,7 @@ payload:
   - DOMAIN-SUFFIX,etherscan.io
   - DOMAIN-SUFFIX,eurekavpt.com
   - DOMAIN-SUFFIX,evernote.com
+  - DOMAIN-SUFFIX,exhentai.org
   - DOMAIN-SUFFIX,extmatrix.com
   - DOMAIN-SUFFIX,eyny.com
   - DOMAIN-SUFFIX,f8.com
@@ -299,6 +306,9 @@ payload:
   - DOMAIN-SUFFIX,ghostnoteapp.com
   - DOMAIN-SUFFIX,gitbook.com
   - DOMAIN-SUFFIX,githack.com
+  - DOMAIN-SUFFIX,github.ai
+  - DOMAIN-SUFFIX,github.career
+  - DOMAIN-SUFFIX,githubsupport.com
   - DOMAIN-SUFFIX,gitlab.com
   - DOMAIN-SUFFIX,gitlab.io
   - DOMAIN-SUFFIX,globalsign.com
@@ -309,6 +319,8 @@ payload:
   - DOMAIN-SUFFIX,gongm.in
   - DOMAIN-SUFFIX,goodreaders.com
   - DOMAIN-SUFFIX,goodreads.com
+  - DOMAIN-SUFFIX,google
+  - DOMAIN-SUFFIX,googlezip.net
   - DOMAIN-SUFFIX,gosetsuden.jp
   - DOMAIN-SUFFIX,graphql.org
   - DOMAIN-SUFFIX,gravatar.com
@@ -323,6 +335,7 @@ payload:
   - DOMAIN-SUFFIX,howtoforge.com
   - DOMAIN-SUFFIX,hoyolab.com
   - DOMAIN-SUFFIX,hoyoverse.com
+  - DOMAIN-SUFFIX,huakacomic.com
   - DOMAIN-SUFFIX,huffpost.com
   - DOMAIN-SUFFIX,hulu.com
   - DOMAIN-SUFFIX,humblebundle.com
@@ -406,6 +419,7 @@ payload:
   - DOMAIN-SUFFIX,macrumors.com
   - DOMAIN-SUFFIX,mailchimp.com
   - DOMAIN-SUFFIX,mangaup.jp
+  - DOMAIN-SUFFIX,manhuabika.com
   - DOMAIN-SUFFIX,manhuaren.com
   - DOMAIN-SUFFIX,marketwatch.com
   - DOMAIN-SUFFIX,mashable.com
@@ -456,6 +470,7 @@ payload:
   - DOMAIN-SUFFIX,nianticlabs.com
   - DOMAIN-SUFFIX,nicovideo.jp
   - DOMAIN-SUFFIX,nih.gov
+  - DOMAIN-SUFFIX,nikke-kr.com
   - DOMAIN-SUFFIX,nimg.jp
   - DOMAIN-SUFFIX,nintendo.com
   - DOMAIN-SUFFIX,nintendo.net
@@ -504,6 +519,7 @@ payload:
   - DOMAIN-SUFFIX,phncdn.com
   - DOMAIN-SUFFIX,phprcdn.com
   - DOMAIN-SUFFIX,piaotian.net
+  - DOMAIN-SUFFIX,pica-id.com
   - DOMAIN-SUFFIX,picacomic.com
   - DOMAIN-SUFFIX,picjs.xyz
   - DOMAIN-SUFFIX,pinboard.in
@@ -681,6 +697,7 @@ payload:
   - DOMAIN-SUFFIX,tiny.cc
   - DOMAIN-SUFFIX,tinychat.com
   - DOMAIN-SUFFIX,tinypic.com
+  - DOMAIN-SUFFIX,tipatipa.xyz
   - DOMAIN-SUFFIX,tmagazine.com
   - DOMAIN-SUFFIX,tmblr.co
   - DOMAIN-SUFFIX,todoist.com
@@ -800,8 +817,10 @@ payload:
   - DOMAIN-SUFFIX,westca.com
   - DOMAIN-SUFFIX,westpoint.edu
   - DOMAIN-SUFFIX,whoer.net
+  - DOMAIN-SUFFIX,wikawika.xyz
   - DOMAIN-SUFFIX,wikibooks.org
   - DOMAIN-SUFFIX,wikidata.org
+  - DOMAIN-SUFFIX,wikifunctions.org
   - DOMAIN-SUFFIX,wikileaks-forum.com
   - DOMAIN-SUFFIX,wikileaks.info
   - DOMAIN-SUFFIX,wikileaks.org
@@ -813,6 +832,7 @@ payload:
   - DOMAIN-SUFFIX,wikipedia.org
   - DOMAIN-SUFFIX,wikiquote.org
   - DOMAIN-SUFFIX,wikisource.org
+  - DOMAIN-SUFFIX,wikispecies.org
   - DOMAIN-SUFFIX,wikiversity.org
   - DOMAIN-SUFFIX,wikivoyage.org
   - DOMAIN-SUFFIX,wikiwand.com
@@ -919,6 +939,8 @@ payload:
   - IP-CIDR,125.6.149.0/24,no-resolve
   - IP-CIDR,125.6.190.0/24,no-resolve
   - IP-CIDR,129.134.0.0/17,no-resolve
+  - IP-CIDR,13.251.24.0/24,no-resolve
+  - IP-CIDR,13.251.41.0/24,no-resolve
   - IP-CIDR,13.32.0.0/15,no-resolve
   - IP-CIDR,13.35.0.0/17,no-resolve
   - IP-CIDR,147.92.128.0/17,no-resolve
@@ -927,6 +949,7 @@ payload:
   - IP-CIDR,158.85.224.160/27,no-resolve
   - IP-CIDR,158.85.46.128/27,no-resolve
   - IP-CIDR,158.85.5.192/27,no-resolve
+  - IP-CIDR,17.252.156.0/23,no-resolve
   - IP-CIDR,173.192.222.160/27,no-resolve
   - IP-CIDR,173.192.231.32/27,no-resolve
   - IP-CIDR,173.194.0.0/16,no-resolve

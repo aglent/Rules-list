@@ -1,9 +1,9 @@
-# https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Clash/OpenAI/OpenAI.yaml
-# https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Clash/Copilot/Copilot.yaml
-# https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Clash/Gemini/Gemini.yaml
+# https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Clash/OpenAI/OpenAI_No_Resolve.yaml
+# https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Clash/Copilot/Copilot_No_Resolve.yaml
+# https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Clash/Gemini/Gemini_No_Resolve.yaml
+# https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Clash/Claude/Claude_No_Resolve.yaml
 
-
-# https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Clash/OpenAI/OpenAI.yaml
+# https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Clash/OpenAI/OpenAI_No_Resolve.yaml
 
 # NAME: OpenAI
 # AUTHOR: blackmatrix7
@@ -48,11 +48,11 @@ payload:
   - DOMAIN-SUFFIX,stripe.com
   - DOMAIN-SUFFIX,turn.livekit.cloud
   - DOMAIN-KEYWORD,openai
-  - IP-CIDR,24.199.123.28/32
-  - IP-CIDR,64.23.132.171/32
-  - IP-ASN,20473
+  - IP-CIDR,24.199.123.28/32,no-resolve
+  - IP-CIDR,64.23.132.171/32,no-resolve
+  - IP-ASN,20473,no-resolve
 
-# https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Clash/Copilot/Copilot.yaml
+# https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Clash/Copilot/Copilot_No_Resolve.yaml
   
 # NAME: Copilot
 # AUTHOR: blackmatrix7
@@ -112,12 +112,12 @@ payload:
   - DOMAIN-SUFFIX,stripe.com
   - DOMAIN-SUFFIX,turn.livekit.cloud
   - DOMAIN-KEYWORD,openaicom-api
-  - IP-CIDR,24.199.123.28/32
-  - IP-CIDR,64.23.132.171/32
-  - IP-ASN,14061
-  - IP-ASN,20473
+  - IP-CIDR,24.199.123.28/32,no-resolve
+  - IP-CIDR,64.23.132.171/32,no-resolve
+  - IP-ASN,14061,no-resolve
+  - IP-ASN,20473,no-resolve
 
-# https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Clash/Gemini/Gemini.yaml
+# https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Clash/Gemini/Gemini_No_Resolve.yaml
 
 # NAME: Gemini
 # AUTHOR: blackmatrix7
@@ -141,3 +141,17 @@ payload:
   - DOMAIN-KEYWORD,colab
   - DOMAIN-KEYWORD,developerprofiles
   - DOMAIN-KEYWORD,generativelanguage
+
+# https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Clash/Claude/Claude_No_Resolve.yaml
+
+# NAME: Claude
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:20:01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 2
+# TOTAL: 3
+payload:
+  - DOMAIN,cdn.usefathom.com
+  - DOMAIN-SUFFIX,anthropic.com
+  - DOMAIN-SUFFIX,claude.ai
